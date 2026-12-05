@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-iap",
+    "version": "0.24.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.24.1"
+          }
+        },
+        {
+          "group": "com.android.billingclient",
+          "module": "billing",
+          "version": {
+            "requires": "9.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-iap-0.24.1.aar",
+          "url": "palbase-iap-0.24.1.aar",
+          "size": 1245212,
+          "sha512": "7a8c067b182c306a37d4ec70685fa0b711d39b483aa4f06e6f873e2d1bfc15dc3d17a682b3f9f594b62e36c292b05b728a2cbaef217383e92dbaac6b734fc6ee",
+          "sha256": "e7d70a48054136ce4f9561ecc99bd37e0f3dfac75dd684044b88bedf49a67913",
+          "sha1": "a7124c29c9938c2a00e3e926535ef37ae6ed811a",
+          "md5": "2408e4ed697a71fee436fcbc5c3833eb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.24.1"
+          }
+        },
+        {
+          "group": "com.android.billingclient",
+          "module": "billing",
+          "version": {
+            "requires": "9.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-iap-0.24.1.aar",
+          "url": "palbase-iap-0.24.1.aar",
+          "size": 1245212,
+          "sha512": "7a8c067b182c306a37d4ec70685fa0b711d39b483aa4f06e6f873e2d1bfc15dc3d17a682b3f9f594b62e36c292b05b728a2cbaef217383e92dbaac6b734fc6ee",
+          "sha256": "e7d70a48054136ce4f9561ecc99bd37e0f3dfac75dd684044b88bedf49a67913",
+          "sha1": "a7124c29c9938c2a00e3e926535ef37ae6ed811a",
+          "md5": "2408e4ed697a71fee436fcbc5c3833eb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-iap-0.24.1-javadoc.jar",
+          "url": "palbase-iap-0.24.1-javadoc.jar",
+          "size": 1691055,
+          "sha512": "25da3d972f33f148be8de2ae7d5f6da2a1c74002a41842aeb5ad9b8832dd41479d743052a05f7d1ea6e13055c217b7aa415e7ecaec75712c1a65c633ade76326",
+          "sha256": "b9d63a529bbd69459f812ac30a1508baa87fb2158c3e9a1689602100bb667b53",
+          "sha1": "a67e57d904eb1ee6d117c21baecc667b2d72e5cc",
+          "md5": "401985d508c8086a633323b32ff64290"
+        }
+      ]
+    }
+  ]
+}
