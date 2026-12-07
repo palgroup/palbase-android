@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-realtime",
+    "version": "0.26.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-realtime-0.26.0.aar",
+          "url": "palbase-realtime-0.26.0.aar",
+          "size": 18631,
+          "sha512": "14383a76cac50e4a4bf63a18bb63f5707a205c700181cd9d3826309e44b06aed8d76afffce1d2a7a72c6c061cdae810a8a1c478615b3fb7bef89a7f022bf6e62",
+          "sha256": "154a523eab571540b20f560db3086895ae15a1eef120f366f367bd457a778e53",
+          "sha1": "32a14eceae305076ce5f0fb98d48c982ad3a4ea4",
+          "md5": "a0a3e3fac28dd8e2acb4016df52abfa5"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-realtime-0.26.0.aar",
+          "url": "palbase-realtime-0.26.0.aar",
+          "size": 18631,
+          "sha512": "14383a76cac50e4a4bf63a18bb63f5707a205c700181cd9d3826309e44b06aed8d76afffce1d2a7a72c6c061cdae810a8a1c478615b3fb7bef89a7f022bf6e62",
+          "sha256": "154a523eab571540b20f560db3086895ae15a1eef120f366f367bd457a778e53",
+          "sha1": "32a14eceae305076ce5f0fb98d48c982ad3a4ea4",
+          "md5": "a0a3e3fac28dd8e2acb4016df52abfa5"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-realtime-0.26.0-javadoc.jar",
+          "url": "palbase-realtime-0.26.0-javadoc.jar",
+          "size": 441071,
+          "sha512": "927e3bddd25bd1e1ab02d2560bf285039a96eb672c1d7bae74f021cef1691a5bdeb15e92d90ea7825ae3c454d957b16ad8cff1ff81a76f36203c921efb240570",
+          "sha256": "db5d3e1d257f9631069ec7fa0ef9d0d53a4c4aef8cc5e6639f236fbf9a7a75e9",
+          "sha1": "a65452c9d60ab243499c99a5a11ed9ee8754914b",
+          "md5": "5095656cfec6b598301cc712827f1036"
+        }
+      ]
+    }
+  ]
+}
