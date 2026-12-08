@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-messaging",
+    "version": "0.27.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-messaging-0.27.0.aar",
+          "url": "palbase-messaging-0.27.0.aar",
+          "size": 863627,
+          "sha512": "7c3921ae8321b637f1802e7cca1a5b65fc4a89f76d9d455d714d18f24f50119bf3efe8e54dc7964b4f9177237deb0b5151d21292a19d576495a87198e57414ac",
+          "sha256": "10e2689e816e993f1957d0d8cbae35581bd561f2b81aabe1f79a755b3c703235",
+          "sha1": "ba4dc50ff435de36f418cd2366fe116380c37cc5",
+          "md5": "f8f710452922374490f4cf7b03445e17"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.startup",
+          "module": "startup-runtime",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-messaging-0.27.0.aar",
+          "url": "palbase-messaging-0.27.0.aar",
+          "size": 863627,
+          "sha512": "7c3921ae8321b637f1802e7cca1a5b65fc4a89f76d9d455d714d18f24f50119bf3efe8e54dc7964b4f9177237deb0b5151d21292a19d576495a87198e57414ac",
+          "sha256": "10e2689e816e993f1957d0d8cbae35581bd561f2b81aabe1f79a755b3c703235",
+          "sha1": "ba4dc50ff435de36f418cd2366fe116380c37cc5",
+          "md5": "f8f710452922374490f4cf7b03445e17"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-messaging-0.27.0-javadoc.jar",
+          "url": "palbase-messaging-0.27.0-javadoc.jar",
+          "size": 1144142,
+          "sha512": "2ee1bff58897346e560c781e8dbe9e013fb8685676d161d905d201bed7a9a8197dd18f9d484542a1a7bb38067659af4107c20153312af7f793c34c89e3d13d4d",
+          "sha256": "2b19facf863f48eb3c22d5c5bded83502f1794ef908cf681ec3ce923c08ee255",
+          "sha1": "bf6c4abf214690b1e081c510e21daf20724053f0",
+          "md5": "f8c0692ebb0e816f4a52c77e2bf08f4c"
+        }
+      ]
+    }
+  ]
+}
