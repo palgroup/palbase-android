@@ -1,0 +1,164 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-wallet-ui",
+    "version": "0.29.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-wallet",
+          "version": {
+            "requires": "0.29.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-payments-ui",
+          "version": {
+            "requires": "0.29.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-wallet-ui-0.29.0.aar",
+          "url": "palbase-wallet-ui-0.29.0.aar",
+          "size": 51004,
+          "sha512": "fc54f40c051b92bd250403ca3831333e08ccb4f37b123a8100758115647751a09567275e69ef2a6e53995ca22890788973beeae4dad9a86dbec93574749e69f4",
+          "sha256": "ff92360631c723b1498c556959c30bc0027e90e0d58bed640a325d367edb8ab9",
+          "sha1": "2701b6705d44557223eb2f081bc5e96ce0a48765",
+          "md5": "92632c4bc8662e6ca3eafbacdc29eed1"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-wallet",
+          "version": {
+            "requires": "0.29.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-payments-ui",
+          "version": {
+            "requires": "0.29.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-wallet-ui-0.29.0.aar",
+          "url": "palbase-wallet-ui-0.29.0.aar",
+          "size": 51004,
+          "sha512": "fc54f40c051b92bd250403ca3831333e08ccb4f37b123a8100758115647751a09567275e69ef2a6e53995ca22890788973beeae4dad9a86dbec93574749e69f4",
+          "sha256": "ff92360631c723b1498c556959c30bc0027e90e0d58bed640a325d367edb8ab9",
+          "sha1": "2701b6705d44557223eb2f081bc5e96ce0a48765",
+          "md5": "92632c4bc8662e6ca3eafbacdc29eed1"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-wallet-ui-0.29.0-javadoc.jar",
+          "url": "palbase-wallet-ui-0.29.0-javadoc.jar",
+          "size": 417957,
+          "sha512": "76dbb46f987b66dcb01f627f09a0783d936cbd4175437aa6b9ac7e6f9a7c84971efb175febbee23d00617a6b44b0b65f804ab51869b5eb6d2ee1f5a86a6a108b",
+          "sha256": "f4b7edc657b11e30cfde1f989028187d3c2668c214621373d73d15cbd9508b19",
+          "sha1": "900f8e4f8db7df875d135b351b331fa38b8be93c",
+          "md5": "b503c0e99a0fb05ef0e916be4361da12"
+        }
+      ]
+    }
+  ]
+}
