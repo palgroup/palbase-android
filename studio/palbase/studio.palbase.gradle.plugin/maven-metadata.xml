@@ -3,8 +3,8 @@
   <groupId>studio.palbase</groupId>
   <artifactId>studio.palbase.gradle.plugin</artifactId>
   <versioning>
-    <latest>0.27.0</latest>
-    <release>0.27.0</release>
+    <latest>0.28.0</latest>
+    <release>0.28.0</release>
     <versions>
       <version>0.10.0</version>
       <version>0.11.0</version>
@@ -33,7 +33,8 @@
       <version>0.26.0</version>
       <version>0.26.1</version>
       <version>0.27.0</version>
+      <version>0.28.0</version>
     </versions>
-    <lastUpdated>20261208162405</lastUpdated>
+    <lastUpdated>20261209071104</lastUpdated>
   </versioning>
 </metadata>
