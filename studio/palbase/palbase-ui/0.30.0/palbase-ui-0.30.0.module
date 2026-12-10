@@ -1,0 +1,157 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-ui",
+    "version": "0.30.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.30.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-ui-0.30.0.aar",
+          "url": "palbase-ui-0.30.0.aar",
+          "size": 168786,
+          "sha512": "328e58be72a63b36940596b4358beda7a1e8f3accf81760f036eeff951d4f9c72328e9ad3b0e599b6cbfe0644c921e99030545394f9cb7778205e430e94c3459",
+          "sha256": "d2a97319a4ae4621db0df66fc44a98d5b37428ab8fbea18e2d22f947a2bad6c5",
+          "sha1": "f52b92141c438a8b896174f29f881ad3db3edee8",
+          "md5": "45260eccb6716dfe08a0538f63cd0bdb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.3.2"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.30.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-ui-0.30.0.aar",
+          "url": "palbase-ui-0.30.0.aar",
+          "size": 168786,
+          "sha512": "328e58be72a63b36940596b4358beda7a1e8f3accf81760f036eeff951d4f9c72328e9ad3b0e599b6cbfe0644c921e99030545394f9cb7778205e430e94c3459",
+          "sha256": "d2a97319a4ae4621db0df66fc44a98d5b37428ab8fbea18e2d22f947a2bad6c5",
+          "sha1": "f52b92141c438a8b896174f29f881ad3db3edee8",
+          "md5": "45260eccb6716dfe08a0538f63cd0bdb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-ui-0.30.0-javadoc.jar",
+          "url": "palbase-ui-0.30.0-javadoc.jar",
+          "size": 421338,
+          "sha512": "ed10da36e2ab541cf006c993fa84be4f215df1ac12f7efad979daa077e86198df857b6926a44b2e2c5282d46ed3c793729b17783b319fcfc0a15c593733c2df5",
+          "sha256": "2c96fd0e698366494c0b685b993b991ae02df86c648ad5be4fa4f8b8a4f9c7e4",
+          "sha1": "cd22bb7c0ca0751ff79cbdc063aa99ff5271429a",
+          "md5": "f51fb6a2916e99c2c2d8f0f3ff173ec2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-wallet",
+    "version": "0.30.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-payments",
+          "version": {
+            "requires": "0.30.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-wallet-0.30.0.aar",
+          "url": "palbase-wallet-0.30.0.aar",
+          "size": 138727,
+          "sha512": "62356413fa470f4fa32d7025408b8d73899014fe9c214a6854b08cd9e71106d03f93fc145dbe4f580327f4a9c6d29701c1b06bc484f7e6f36afa12205876745d",
+          "sha256": "58356ff39d1fff60f17dd0861b621e37317fea584482149ebdbc4f5ac59d32ed",
+          "sha1": "39efbbfd948ad79c9e429901e140ad106f48e428",
+          "md5": "a58d911ca206fad4b26f768d4de5ef0c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-payments",
+          "version": {
+            "requires": "0.30.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-wallet-0.30.0.aar",
+          "url": "palbase-wallet-0.30.0.aar",
+          "size": 138727,
+          "sha512": "62356413fa470f4fa32d7025408b8d73899014fe9c214a6854b08cd9e71106d03f93fc145dbe4f580327f4a9c6d29701c1b06bc484f7e6f36afa12205876745d",
+          "sha256": "58356ff39d1fff60f17dd0861b621e37317fea584482149ebdbc4f5ac59d32ed",
+          "sha1": "39efbbfd948ad79c9e429901e140ad106f48e428",
+          "md5": "a58d911ca206fad4b26f768d4de5ef0c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-wallet-0.30.0-javadoc.jar",
+          "url": "palbase-wallet-0.30.0-javadoc.jar",
+          "size": 498040,
+          "sha512": "ee4fa5a41a38ff1cbe9217d3bb37fd09103e81a012542f51abdbdc99fa92c8bbe5860655cfeffd0d82ebf0274627d1cf4a3ec353b4be2b851824b2beb17b1523",
+          "sha256": "d72124bf626f22835293bc07e8f84e7933755dc120e0375c9bca1c53ffcb14bd",
+          "sha1": "516040616c4f7276db4c91aa16986f210a53c657",
+          "md5": "5bc78ba3cc29195d19ff890c39ae42b2"
+        }
+      ]
+    }
+  ]
+}
