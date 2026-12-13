@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-analytics",
+    "version": "0.31.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.31.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-analytics-0.31.1.aar",
+          "url": "palbase-analytics-0.31.1.aar",
+          "size": 243142,
+          "sha512": "a32f0ece495114e1cc41b92114008099a89222e2c83b2546ff8f40837bd7d7e6384fc961be214bbbdbf65c3cec2ffbbb7c45740b8fbf2a527817b37ef6159621",
+          "sha256": "29cdaf2f914e7947208fc868d43d2c4ff4b731d15c2e7b3ccdd1e22f8f9779fc",
+          "sha1": "f54d0ed96937123de8a178b806ee4a2b07f4da54",
+          "md5": "418b9b6013f822dd940c5dfd250a8c41"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.installreferrer",
+          "module": "installreferrer",
+          "version": {
+            "requires": "2.2"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.31.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-analytics-0.31.1.aar",
+          "url": "palbase-analytics-0.31.1.aar",
+          "size": 243142,
+          "sha512": "a32f0ece495114e1cc41b92114008099a89222e2c83b2546ff8f40837bd7d7e6384fc961be214bbbdbf65c3cec2ffbbb7c45740b8fbf2a527817b37ef6159621",
+          "sha256": "29cdaf2f914e7947208fc868d43d2c4ff4b731d15c2e7b3ccdd1e22f8f9779fc",
+          "sha1": "f54d0ed96937123de8a178b806ee4a2b07f4da54",
+          "md5": "418b9b6013f822dd940c5dfd250a8c41"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-analytics-0.31.1-javadoc.jar",
+          "url": "palbase-analytics-0.31.1-javadoc.jar",
+          "size": 595659,
+          "sha512": "417a591f1279dc6642586969759e0c5484a965f289cc6ea37a4475d479e0beacedecf877a80ac86638000a1c2acdf3db735ae795f0c65cd1b96c8c79a027fbf6",
+          "sha256": "168dd5d363affa0c8f8e288dd9eec41e6e75f9dcf281cef4b62ab5d676a26c6f",
+          "sha1": "3806b3caef89dd02d57f93e5a81ce5a6f69898cc",
+          "md5": "beba2350dc77ea46296ebac5bf02b639"
+        }
+      ]
+    }
+  ]
+}
