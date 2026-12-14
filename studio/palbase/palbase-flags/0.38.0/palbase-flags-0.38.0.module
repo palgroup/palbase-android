@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-flags",
+    "version": "0.38.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.38.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-flags-0.38.0.aar",
+          "url": "palbase-flags-0.38.0.aar",
+          "size": 96470,
+          "sha512": "a637ddd479a58f529749ccb99b6a1283efd427bd33dc1d6215a3d2b8ebeb8e3fc06e0b162ef3090d6b67c85e67d7e496eac1d5b9ba0cbd16c2a94b0643a0b4e0",
+          "sha256": "f6dde14f1846cda172e73e4bae65a43f2b2fd8f32209b7ca5a02228e0e1d0c79",
+          "sha1": "a6bcae78cd4854aebf48d08643196209eb69e574",
+          "md5": "2935fd068c2ce197c0446bad8518b7d8"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.38.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-flags-0.38.0.aar",
+          "url": "palbase-flags-0.38.0.aar",
+          "size": 96470,
+          "sha512": "a637ddd479a58f529749ccb99b6a1283efd427bd33dc1d6215a3d2b8ebeb8e3fc06e0b162ef3090d6b67c85e67d7e496eac1d5b9ba0cbd16c2a94b0643a0b4e0",
+          "sha256": "f6dde14f1846cda172e73e4bae65a43f2b2fd8f32209b7ca5a02228e0e1d0c79",
+          "sha1": "a6bcae78cd4854aebf48d08643196209eb69e574",
+          "md5": "2935fd068c2ce197c0446bad8518b7d8"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-flags-0.38.0-javadoc.jar",
+          "url": "palbase-flags-0.38.0-javadoc.jar",
+          "size": 504050,
+          "sha512": "a2fc676feb6763e77f42a32f20d7716e06131b58fced5f717c8cdc213c1114378af2265b2673aaf3b25dfbe107b931d7c172fdb59d35c643f2fda297f91f39a9",
+          "sha256": "28bdfe1c9ac533be771846c4a092e221616cb463852ba71d766f51a946551af2",
+          "sha1": "a3b356301ec40a61887e1086b45061d921ea7e27",
+          "md5": "35a0b6c7a3149b244e967e3c3dca4200"
+        }
+      ]
+    }
+  ]
+}
