@@ -1,0 +1,150 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-payments-ui",
+    "version": "0.36.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-payments",
+          "version": {
+            "requires": "0.36.1"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-payments-ui-0.36.1.aar",
+          "url": "palbase-payments-ui-0.36.1.aar",
+          "size": 97841,
+          "sha512": "b1b2271253b04134c3885fd06711487763445296c695b58c19dd56450bc4b24c1df3a852743e419678adaa36d99af0c9b3f8b949cad40d796a8e19a76f2bff63",
+          "sha256": "51450885576c70c9d8fe5c3a1566f17e730f30193d1580790e4f6d153cbd6799",
+          "sha1": "37a2c120904b64665a4aecfe69df8c904a75680e",
+          "md5": "096a527ebf88c333ae7dec9a21d2d6a8"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-payments",
+          "version": {
+            "requires": "0.36.1"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-payments-ui-0.36.1.aar",
+          "url": "palbase-payments-ui-0.36.1.aar",
+          "size": 97841,
+          "sha512": "b1b2271253b04134c3885fd06711487763445296c695b58c19dd56450bc4b24c1df3a852743e419678adaa36d99af0c9b3f8b949cad40d796a8e19a76f2bff63",
+          "sha256": "51450885576c70c9d8fe5c3a1566f17e730f30193d1580790e4f6d153cbd6799",
+          "sha1": "37a2c120904b64665a4aecfe69df8c904a75680e",
+          "md5": "096a527ebf88c333ae7dec9a21d2d6a8"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-payments-ui-0.36.1-javadoc.jar",
+          "url": "palbase-payments-ui-0.36.1-javadoc.jar",
+          "size": 436315,
+          "sha512": "024b4d3829a87c2634b5f8ac4e55ed0d0a83b1fdfd65f1b1b79b5baa7be3c714829419e27c0fa098e882313f751fa15a8bf32b1744fad1c5b90130f403129185",
+          "sha256": "38713a36211cd9f0a39921aee623b3302e15977b3ec82fc2c7db5cb2dcd03801",
+          "sha1": "e24950453feeab8505a8d391598e3478719742fa",
+          "md5": "675b971e394a3c627fbe6416de662738"
+        }
+      ]
+    }
+  ]
+}
