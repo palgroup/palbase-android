@@ -1,0 +1,159 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-notify",
+    "version": "0.42.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.42.0"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-bom",
+          "version": {
+            "requires": "35.0.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-messaging"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-notify-0.42.0.aar",
+          "url": "palbase-notify-0.42.0.aar",
+          "size": 953720,
+          "sha512": "07b21efa71b0e9baff6cc3bfdf0abd026ff64e0a52f506ee48f0130ab84a212f40dbe2ef7fce9a4db6f34c4aa8cb2e0ae5d0b0aa957372c3f6b93740798483e3",
+          "sha256": "24955dd225ae85642672e520d69db0e2dc6d67905a5d3df9e894f69eae09e8de",
+          "sha1": "e34b9259be3eb24b849e657b8008f82f3d14790f",
+          "md5": "4dc2662ff26c429e1a59a5e00c9db9ef"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.startup",
+          "module": "startup-runtime",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.3.2"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.42.0"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-bom",
+          "version": {
+            "requires": "35.0.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-messaging"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-notify-0.42.0.aar",
+          "url": "palbase-notify-0.42.0.aar",
+          "size": 953720,
+          "sha512": "07b21efa71b0e9baff6cc3bfdf0abd026ff64e0a52f506ee48f0130ab84a212f40dbe2ef7fce9a4db6f34c4aa8cb2e0ae5d0b0aa957372c3f6b93740798483e3",
+          "sha256": "24955dd225ae85642672e520d69db0e2dc6d67905a5d3df9e894f69eae09e8de",
+          "sha1": "e34b9259be3eb24b849e657b8008f82f3d14790f",
+          "md5": "4dc2662ff26c429e1a59a5e00c9db9ef"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-notify-0.42.0-javadoc.jar",
+          "url": "palbase-notify-0.42.0-javadoc.jar",
+          "size": 1426556,
+          "sha512": "ece410adc2c77ee3e7817fe98e7284ad518cbe5e9c196a3d8fa4f1280700eddad6fbc61d3c2b8efc0fc0094a01a6d31a59299c083f8bfa0ee410326a50dd027d",
+          "sha256": "0d106a87b1562eb133286567465fb621366e61b59efe41d7e9d8ba42c16fc047",
+          "sha1": "96ff502f5350850c1c0e8df42f84b06e1cd4b71a",
+          "md5": "50875448274b21edfb7bdf3bf46a2925"
+        }
+      ]
+    }
+  ]
+}
