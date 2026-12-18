@@ -3,8 +3,8 @@
   <groupId>studio.palbase</groupId>
   <artifactId>palbase-payments-ui</artifactId>
   <versioning>
-    <latest>0.46.0</latest>
-    <release>0.46.0</release>
+    <latest>0.47.0</latest>
+    <release>0.47.0</release>
     <versions>
       <version>0.20.1</version>
       <version>0.21.0</version>
@@ -38,7 +38,8 @@
       <version>0.44.0</version>
       <version>0.45.0</version>
       <version>0.46.0</version>
+      <version>0.47.0</version>
     </versions>
-    <lastUpdated>20261217222458</lastUpdated>
+    <lastUpdated>20261218213706</lastUpdated>
   </versioning>
 </metadata>
