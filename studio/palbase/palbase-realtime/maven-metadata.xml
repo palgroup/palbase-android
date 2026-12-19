@@ -3,8 +3,8 @@
   <groupId>studio.palbase</groupId>
   <artifactId>palbase-realtime</artifactId>
   <versioning>
-    <latest>0.47.0</latest>
-    <release>0.47.0</release>
+    <latest>0.47.1</latest>
+    <release>0.47.1</release>
     <versions>
       <version>0.1.0</version>
       <version>0.1.1</version>
@@ -75,7 +75,8 @@
       <version>0.45.0</version>
       <version>0.46.0</version>
       <version>0.47.0</version>
+      <version>0.47.1</version>
     </versions>
-    <lastUpdated>20261218213716</lastUpdated>
+    <lastUpdated>20261219100151</lastUpdated>
   </versioning>
 </metadata>
