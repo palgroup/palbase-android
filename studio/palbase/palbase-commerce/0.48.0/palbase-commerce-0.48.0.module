@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-commerce",
+    "version": "0.48.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.48.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-commerce-0.48.0.aar",
+          "url": "palbase-commerce-0.48.0.aar",
+          "size": 768676,
+          "sha512": "aa9bb6fe68cf56edbd0a46db0ccc273e256a268dfefd97069369c196eaa3cf1d86e5a11b04c589c3d3e5a5410b9d4172335a531330f3a680ba1595347799d41b",
+          "sha256": "71fd73c2aff70e77ae281dc9713667c8ed2de354177c07f41c2da7c2c1accb95",
+          "sha1": "c0d0225085cd20d2ea354317ecfd9b55af02b40c",
+          "md5": "9915104c9d9100d30e3847a938994690"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.48.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-commerce-0.48.0.aar",
+          "url": "palbase-commerce-0.48.0.aar",
+          "size": 768676,
+          "sha512": "aa9bb6fe68cf56edbd0a46db0ccc273e256a268dfefd97069369c196eaa3cf1d86e5a11b04c589c3d3e5a5410b9d4172335a531330f3a680ba1595347799d41b",
+          "sha256": "71fd73c2aff70e77ae281dc9713667c8ed2de354177c07f41c2da7c2c1accb95",
+          "sha1": "c0d0225085cd20d2ea354317ecfd9b55af02b40c",
+          "md5": "9915104c9d9100d30e3847a938994690"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-commerce-0.48.0-javadoc.jar",
+          "url": "palbase-commerce-0.48.0-javadoc.jar",
+          "size": 919669,
+          "sha512": "6fbe1969b03f3e6fb5c607aad713254551c351a69cb87c50c3dbd3bd811e9682c274c1ddcef5d551dc508ca4577fb6c56f1769c17a58a7c05527b0d0387c69f6",
+          "sha256": "8c0c7ff65b84624b5e89a3db7a8f6ae85df8548f9e001b192174165591add485",
+          "sha1": "316bdc714e1e977b2f4b099d0a941d93a0cfc811",
+          "md5": "3c58583a6bc9ea6d695ce39b69a425dd"
+        }
+      ]
+    }
+  ]
+}
