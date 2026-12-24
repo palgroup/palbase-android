@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-ai",
+    "version": "0.60.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.60.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-ai-0.60.0.aar",
+          "url": "palbase-ai-0.60.0.aar",
+          "size": 1718126,
+          "sha512": "2469b9b61161b978d207125c9dcb3ebf8dfd71c2a8581e50708b58693df199591a557787bc9ded0488a9c9243017e82575521abc80b1611f9bb8584c95ee007d",
+          "sha256": "e0ded567df9b3ce1b125d7460ae59fcdff570f4ada9d5e7746ff239b154f6692",
+          "sha1": "b02e5dd429f4643a28c5e91f1283bc3f3a0d36df",
+          "md5": "239a143ebe7e3ecc1307a4979c31ded2"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.60.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-ai-0.60.0.aar",
+          "url": "palbase-ai-0.60.0.aar",
+          "size": 1718126,
+          "sha512": "2469b9b61161b978d207125c9dcb3ebf8dfd71c2a8581e50708b58693df199591a557787bc9ded0488a9c9243017e82575521abc80b1611f9bb8584c95ee007d",
+          "sha256": "e0ded567df9b3ce1b125d7460ae59fcdff570f4ada9d5e7746ff239b154f6692",
+          "sha1": "b02e5dd429f4643a28c5e91f1283bc3f3a0d36df",
+          "md5": "239a143ebe7e3ecc1307a4979c31ded2"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-ai-0.60.0-javadoc.jar",
+          "url": "palbase-ai-0.60.0-javadoc.jar",
+          "size": 2070118,
+          "sha512": "39e7d12bcab5d254e89ed983a84ba59fcc5f0377ffdc859b1a1e408943d6f0d06538beb58a8de702e06d0a48dc3c46f962be2c0b7de0542c99cab9286a843513",
+          "sha256": "5e0f284a2ffacfbd46e0fd682a13a54ccf1effbe93508258bf38cf4ed523430b",
+          "sha1": "ff9872457e743a342b483edb526fbcd3a7426416",
+          "md5": "d4b7a8e678cab3e7e26c37b7c47e9450"
+        }
+      ]
+    }
+  ]
+}
