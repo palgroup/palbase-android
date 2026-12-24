@@ -1,0 +1,178 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-simulators",
+    "version": "0.59.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-simulators-0.59.0.aar",
+          "url": "palbase-simulators-0.59.0.aar",
+          "size": 306367,
+          "sha512": "e4e8f5acd231d290561b5b7aa5bd692d7cc5b623ea760d8dd2a91ccacab6df44b7e2bf0cc8691d1d304b84aa331c933aa2e34c64ca11c1f6bbc6ca323717769c",
+          "sha256": "40c62c3719e6a086b99383d7ba93d44dd1eac12365abb52679e91115992a011c",
+          "sha1": "23bb890808c640fda581b23a5115b8fce60ac2be",
+          "md5": "3ac8afe94ca30708ec3f28dbe9739d25"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "androidx.webkit",
+          "module": "webkit",
+          "version": {
+            "requires": "1.18.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-simulators-0.59.0.aar",
+          "url": "palbase-simulators-0.59.0.aar",
+          "size": 306367,
+          "sha512": "e4e8f5acd231d290561b5b7aa5bd692d7cc5b623ea760d8dd2a91ccacab6df44b7e2bf0cc8691d1d304b84aa331c933aa2e34c64ca11c1f6bbc6ca323717769c",
+          "sha256": "40c62c3719e6a086b99383d7ba93d44dd1eac12365abb52679e91115992a011c",
+          "sha1": "23bb890808c640fda581b23a5115b8fce60ac2be",
+          "md5": "3ac8afe94ca30708ec3f28dbe9739d25"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-simulators-0.59.0-javadoc.jar",
+          "url": "palbase-simulators-0.59.0-javadoc.jar",
+          "size": 616688,
+          "sha512": "1ea0b905e3f5b0b4e46dda3386a6e535d4107cdce7fd9483cd5759d326a427df978891f24ff948b74805c53088c2620885a8aee848deb1abf7ac022041bc1c65",
+          "sha256": "080570c03e819288307311edf038090e7bb8906268dfba83fbd3a3b401a883ff",
+          "sha1": "b12aaf3f4e3ecfc771f6071b48dc2073c2236b2b",
+          "md5": "09726182568a696a36011ab30c75f1f0"
+        }
+      ]
+    }
+  ]
+}
