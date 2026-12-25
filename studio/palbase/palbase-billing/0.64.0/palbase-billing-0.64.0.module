@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-billing",
+    "version": "0.64.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.64.0"
+          }
+        },
+        {
+          "group": "com.android.billingclient",
+          "module": "billing",
+          "version": {
+            "requires": "9.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-billing-0.64.0.aar",
+          "url": "palbase-billing-0.64.0.aar",
+          "size": 1251269,
+          "sha512": "8418ef2734beb8b3e0abf16b36d582a3b907bf88290244c092560279d81f503e92ae87ecdbfbd40b8ad6533c0795662c92d309ea9a178f1995747c84fc8e8ade",
+          "sha256": "0d043cbd6c629e8eafcff9900dc01c85a44c57fe1769c6a4e9ce634dd35b01cd",
+          "sha1": "2d557ad694596be1658d2d70824bfadb0e2ff361",
+          "md5": "d7679bd522d4478d2a377802ea75b2c8"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.64.0"
+          }
+        },
+        {
+          "group": "com.android.billingclient",
+          "module": "billing",
+          "version": {
+            "requires": "9.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-billing-0.64.0.aar",
+          "url": "palbase-billing-0.64.0.aar",
+          "size": 1251269,
+          "sha512": "8418ef2734beb8b3e0abf16b36d582a3b907bf88290244c092560279d81f503e92ae87ecdbfbd40b8ad6533c0795662c92d309ea9a178f1995747c84fc8e8ade",
+          "sha256": "0d043cbd6c629e8eafcff9900dc01c85a44c57fe1769c6a4e9ce634dd35b01cd",
+          "sha1": "2d557ad694596be1658d2d70824bfadb0e2ff361",
+          "md5": "d7679bd522d4478d2a377802ea75b2c8"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-billing-0.64.0-javadoc.jar",
+          "url": "palbase-billing-0.64.0-javadoc.jar",
+          "size": 1702253,
+          "sha512": "d590465edf937c631d8ad5f0da19d4301906c166dcdc6773f8b85de47c36640748c5a9edab0d75d406b52a9b69bcd665cb4bb679e631440679ef04cf489a3c4b",
+          "sha256": "c2f3eebc9a1656ef6a4bff6078bc80dba202b188049e2e0b9b0eadb266d729cf",
+          "sha1": "ed28bb203d4fc3586854fb4752c16e7d3ae6c674",
+          "md5": "17111ac7c4ba5aeb02dfa379b6df060e"
+        }
+      ]
+    }
+  ]
+}
