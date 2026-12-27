@@ -1,0 +1,142 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-notify-bridge",
+    "version": "0.67.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.67.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-notify",
+          "version": {
+            "requires": "0.67.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-notify-bridge-0.67.0.aar",
+          "url": "palbase-notify-bridge-0.67.0.aar",
+          "size": 85970,
+          "sha512": "75273fab3b3ba1b89b2a29f615645d3a97f5bcdd52b77e87c40f651c658437a7fe317e5755029b0efdd23e1e7cee347d8750996496dd3a7978fc998711ce3a9b",
+          "sha256": "51c1ddcda4a4e62526c9bdd521ba7beacac1a330c0fe069ec3c97de2808dce69",
+          "sha1": "3114fcc97a9e2ec1432742dd4aa98b04df6c3e1d",
+          "md5": "4c7bbfeba8b2ba7da94edaca608917d3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-notify-ui",
+          "version": {
+            "requires": "0.67.0"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.67.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-notify",
+          "version": {
+            "requires": "0.67.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-notify-bridge-0.67.0.aar",
+          "url": "palbase-notify-bridge-0.67.0.aar",
+          "size": 85970,
+          "sha512": "75273fab3b3ba1b89b2a29f615645d3a97f5bcdd52b77e87c40f651c658437a7fe317e5755029b0efdd23e1e7cee347d8750996496dd3a7978fc998711ce3a9b",
+          "sha256": "51c1ddcda4a4e62526c9bdd521ba7beacac1a330c0fe069ec3c97de2808dce69",
+          "sha1": "3114fcc97a9e2ec1432742dd4aa98b04df6c3e1d",
+          "md5": "4c7bbfeba8b2ba7da94edaca608917d3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-notify-bridge-0.67.0-javadoc.jar",
+          "url": "palbase-notify-bridge-0.67.0-javadoc.jar",
+          "size": 464137,
+          "sha512": "3ae695f40918256dd139c4e185ca48d45ce33777323ad66a652d1d2265f8676b7104f15d141241ac34e8c9069a2d3f2f3bf3e7d343119a14df1a8a11a62eaff7",
+          "sha256": "6d5c2581bb667f1c549c64a0fc55433b05f04313fa120a62ba57b02b328d5ea3",
+          "sha1": "989f6448a16f82f0865476d7bf89e6165acdb256",
+          "md5": "d030479d8d0f28855fcdf7c908f60282"
+        }
+      ]
+    }
+  ]
+}
