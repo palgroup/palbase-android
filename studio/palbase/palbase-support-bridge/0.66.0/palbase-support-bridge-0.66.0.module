@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-support-bridge",
+    "version": "0.66.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.66.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-support",
+          "version": {
+            "requires": "0.66.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-support-bridge-0.66.0.aar",
+          "url": "palbase-support-bridge-0.66.0.aar",
+          "size": 116564,
+          "sha512": "254ed57d4c59b28db5d8abf6f54a7a224f0b740ff1b154ccd1bf8100ae14bfebe094e91e51ff78b8ebd572fc65c4d4dbac9f174882e8822fbc426063c101cac2",
+          "sha256": "984ed5dea7daa02c8d1434650916de9f652bdecdb370f4fb96b9a71b6a0a56e2",
+          "sha1": "fc1d755d26149d20554d9a00283b7ea12b0405dc",
+          "md5": "2746d2cda500e944b120157550e8eb29"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-messaging-bridge",
+          "version": {
+            "requires": "0.66.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.66.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-support",
+          "version": {
+            "requires": "0.66.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-support-bridge-0.66.0.aar",
+          "url": "palbase-support-bridge-0.66.0.aar",
+          "size": 116564,
+          "sha512": "254ed57d4c59b28db5d8abf6f54a7a224f0b740ff1b154ccd1bf8100ae14bfebe094e91e51ff78b8ebd572fc65c4d4dbac9f174882e8822fbc426063c101cac2",
+          "sha256": "984ed5dea7daa02c8d1434650916de9f652bdecdb370f4fb96b9a71b6a0a56e2",
+          "sha1": "fc1d755d26149d20554d9a00283b7ea12b0405dc",
+          "md5": "2746d2cda500e944b120157550e8eb29"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-support-bridge-0.66.0-javadoc.jar",
+          "url": "palbase-support-bridge-0.66.0-javadoc.jar",
+          "size": 403272,
+          "sha512": "98bbf43277581a9d957c2ce0328109bdcbc0b6ff109fec118ac54b3bef73d91596df25ef9736a26b463b23891fbcedc053ebb2ddb54d2dcbf2a674ca641a3edf",
+          "sha256": "b56359c9e1e48c89b9a0a4dd6fd6020ab667a5493178eeffdeae4da2a6629c5c",
+          "sha1": "31efbafca17bbbfce9e4373f6203255c62aa4247",
+          "md5": "655c77f878d24cd03e48ebb0e9caf2a1"
+        }
+      ]
+    }
+  ]
+}
