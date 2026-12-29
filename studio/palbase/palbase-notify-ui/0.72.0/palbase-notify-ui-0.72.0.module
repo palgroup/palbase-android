@@ -1,0 +1,171 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-notify-ui",
+    "version": "0.72.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-notify",
+          "version": {
+            "requires": "0.72.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-ui",
+          "version": {
+            "requires": "0.72.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-notify-ui-0.72.0.aar",
+          "url": "palbase-notify-ui-0.72.0.aar",
+          "size": 60205,
+          "sha512": "ae932f2c828a733bdad7d0985f7c2272a0127ad9307efccd127f0da502344c8208438c2532bf18324a99460e477967b307f44b03776c811666a579efa9caa0a8",
+          "sha256": "9cf4d990f80bc66835c053ba49105585d3cc6dc8e8b646d05788f49e8ac45d80",
+          "sha1": "c423b4fbe0a449e3c099653699b3294252f0ce04",
+          "md5": "49df9997db85969f15e67917d7c79238"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-notify",
+          "version": {
+            "requires": "0.72.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-ui",
+          "version": {
+            "requires": "0.72.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-notify-ui-0.72.0.aar",
+          "url": "palbase-notify-ui-0.72.0.aar",
+          "size": 60205,
+          "sha512": "ae932f2c828a733bdad7d0985f7c2272a0127ad9307efccd127f0da502344c8208438c2532bf18324a99460e477967b307f44b03776c811666a579efa9caa0a8",
+          "sha256": "9cf4d990f80bc66835c053ba49105585d3cc6dc8e8b646d05788f49e8ac45d80",
+          "sha1": "c423b4fbe0a449e3c099653699b3294252f0ce04",
+          "md5": "49df9997db85969f15e67917d7c79238"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-notify-ui-0.72.0-javadoc.jar",
+          "url": "palbase-notify-ui-0.72.0-javadoc.jar",
+          "size": 416366,
+          "sha512": "2e30351040f0c499f6a545669ca545b78724bf336bcc65e6fc1a373403286ca75ddf53166e12b62a9eac14a8950be616474cf8b056559d2233fcda90e5c36f00",
+          "sha256": "c4e3d1e87ac1c296f3491495d1db807c51ba4e3dadd8b45d89449a57cc8d012f",
+          "sha1": "91d3fd1e52e2a49a2e9f04ca911a30538c72a7d5",
+          "md5": "2dc4be7fa2295d7562de81c47083c532"
+        }
+      ]
+    }
+  ]
+}
