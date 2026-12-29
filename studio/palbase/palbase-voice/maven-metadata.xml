@@ -3,8 +3,8 @@
   <groupId>studio.palbase</groupId>
   <artifactId>palbase-voice</artifactId>
   <versioning>
-    <latest>0.70.0</latest>
-    <release>0.70.0</release>
+    <latest>0.71.0</latest>
+    <release>0.71.0</release>
     <versions>
       <version>0.4.0</version>
       <version>0.5.0</version>
@@ -94,7 +94,8 @@
       <version>0.68.1</version>
       <version>0.69.1</version>
       <version>0.70.0</version>
+      <version>0.71.0</version>
     </versions>
-    <lastUpdated>20261228195708</lastUpdated>
+    <lastUpdated>20261229002132</lastUpdated>
   </versioning>
 </metadata>

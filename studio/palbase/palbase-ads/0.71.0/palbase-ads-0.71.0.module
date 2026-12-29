@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-ads",
+    "version": "0.71.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.71.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-ads-0.71.0.aar",
+          "url": "palbase-ads-0.71.0.aar",
+          "size": 259371,
+          "sha512": "9af4b7f8a0357aaa70d1aa3436db29ab7e80d0a3783e7221692c26c791d0338e732ccb2b6c8c8bd5e38c0c73e50f0902d64b4314ba02be9c5072ec4b7dcbafac",
+          "sha256": "ab27720e9649d2c125eca0175464fc83e8fc5959b3b00367823747e80f42960b",
+          "sha1": "a32e068dcafa6ffdf70108f2648be16e00e95fe9",
+          "md5": "7201ec5ba39258a6460cb7a30fbcce43"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.71.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-ads-0.71.0.aar",
+          "url": "palbase-ads-0.71.0.aar",
+          "size": 259371,
+          "sha512": "9af4b7f8a0357aaa70d1aa3436db29ab7e80d0a3783e7221692c26c791d0338e732ccb2b6c8c8bd5e38c0c73e50f0902d64b4314ba02be9c5072ec4b7dcbafac",
+          "sha256": "ab27720e9649d2c125eca0175464fc83e8fc5959b3b00367823747e80f42960b",
+          "sha1": "a32e068dcafa6ffdf70108f2648be16e00e95fe9",
+          "md5": "7201ec5ba39258a6460cb7a30fbcce43"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-ads-0.71.0-javadoc.jar",
+          "url": "palbase-ads-0.71.0-javadoc.jar",
+          "size": 602520,
+          "sha512": "eb365ef20dc8953b28c2b24958b258383bbbe54d2e329451af95676defafe86c90c8e203d43c7e3250dae86396e2bb9bcb515eb581ed0a1b7bc4e983121dd969",
+          "sha256": "5f45862ae57f884eb2a0a47093c221a666dde5bc1636d02d3bee1bd90c8caa0c",
+          "sha1": "4fa1e56fd715ef0129dee2df5835e1b253c71e5c",
+          "md5": "c918bd86cdd780c60cd9f6a28dff892d"
+        }
+      ]
+    }
+  ]
+}
