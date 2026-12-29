@@ -1,0 +1,156 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-notify-bridge",
+    "version": "0.74.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.74.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-notify",
+          "version": {
+            "requires": "0.74.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-ui",
+          "version": {
+            "requires": "0.74.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-notify-bridge-0.74.0.aar",
+          "url": "palbase-notify-bridge-0.74.0.aar",
+          "size": 85283,
+          "sha512": "bc2c703fa4a3c05436b51473d1cb3cd5bcd6e275ba257fd82835e812bf0c6044d600a546e6c0ef93de14483a5395f9f5f86921699fa1872b7be92c4a7aa08942",
+          "sha256": "386b911110db91aa4d4e44eb1870d3eb088b1e2da579e45a6db56842fc196f74",
+          "sha1": "cd67b5a6ee8eb9fbad0c571b0c24dee227dbf5fd",
+          "md5": "e045137f0d2db15ee97e7114ae0bad2d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-notify-ui",
+          "version": {
+            "requires": "0.74.0"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.74.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-notify",
+          "version": {
+            "requires": "0.74.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-ui",
+          "version": {
+            "requires": "0.74.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-notify-bridge-0.74.0.aar",
+          "url": "palbase-notify-bridge-0.74.0.aar",
+          "size": 85283,
+          "sha512": "bc2c703fa4a3c05436b51473d1cb3cd5bcd6e275ba257fd82835e812bf0c6044d600a546e6c0ef93de14483a5395f9f5f86921699fa1872b7be92c4a7aa08942",
+          "sha256": "386b911110db91aa4d4e44eb1870d3eb088b1e2da579e45a6db56842fc196f74",
+          "sha1": "cd67b5a6ee8eb9fbad0c571b0c24dee227dbf5fd",
+          "md5": "e045137f0d2db15ee97e7114ae0bad2d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-notify-bridge-0.74.0-javadoc.jar",
+          "url": "palbase-notify-bridge-0.74.0-javadoc.jar",
+          "size": 463793,
+          "sha512": "61f35442a7e381aeef2fca017bcd7d365d030cfcff56efdd53c41277cff637c2777adcc63b7e1f66d1fe187e1037bc70c632ceb3fb4e92033e7795796a44f2ee",
+          "sha256": "753feb9f049ab5f5d4416833ea31d6e7c7992a288bde28753b6432ee4d71ee2a",
+          "sha1": "355481010b1c49810107a8f3d06890ddb07fbda1",
+          "md5": "4dc6e53b2edfb051d8269b2eab144b2a"
+        }
+      ]
+    }
+  ]
+}
