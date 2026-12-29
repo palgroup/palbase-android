@@ -1,0 +1,159 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-bridge",
+    "version": "0.74.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.74.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-palbe",
+          "version": {
+            "requires": "0.74.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-bridge-0.74.1.aar",
+          "url": "palbase-bridge-0.74.1.aar",
+          "size": 920650,
+          "sha512": "250ca88aa04b9c0698ae1cac3574d4b17eb17a0c300306c18a95574142a9a19f06c1c29763faf01ca600526748f8ef578e5229488cc359fb1ae20ba104f62b16",
+          "sha256": "9d22109bb344830acf8df2b5e98db508052c5f4873bb038dd0e4b65317c7a620",
+          "sha1": "d598f07783127f3b295ba5ceffb9fca2f461c7de",
+          "md5": "9a57c01571fbed857492c806b7665c8a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-ai",
+          "version": {
+            "requires": "0.74.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-analytics",
+          "version": {
+            "requires": "0.74.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-flags",
+          "version": {
+            "requires": "0.74.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-realtime",
+          "version": {
+            "requires": "0.74.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-storage",
+          "version": {
+            "requires": "0.74.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.74.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-palbe",
+          "version": {
+            "requires": "0.74.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-bridge-0.74.1.aar",
+          "url": "palbase-bridge-0.74.1.aar",
+          "size": 920650,
+          "sha512": "250ca88aa04b9c0698ae1cac3574d4b17eb17a0c300306c18a95574142a9a19f06c1c29763faf01ca600526748f8ef578e5229488cc359fb1ae20ba104f62b16",
+          "sha256": "9d22109bb344830acf8df2b5e98db508052c5f4873bb038dd0e4b65317c7a620",
+          "sha1": "d598f07783127f3b295ba5ceffb9fca2f461c7de",
+          "md5": "9a57c01571fbed857492c806b7665c8a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-bridge-0.74.1-javadoc.jar",
+          "url": "palbase-bridge-0.74.1-javadoc.jar",
+          "size": 460731,
+          "sha512": "acc9711dcd7ceb1877fb12fce674f71394ee25ed7b58d0c466dc0ab833d102efb7e19f9742ae9cade7823e5c67be4e33e69b04833d9a81c81175e50d8b7e8e98",
+          "sha256": "6711c6988fa6915802b28001d8ba27b5f1faebb4d2ed6693c56b1541456faf37",
+          "sha1": "cc385941d90ecb511abdfe44679ad27f6440995e",
+          "md5": "dd05b4c48efdde528962bd540c342ea4"
+        }
+      ]
+    }
+  ]
+}
