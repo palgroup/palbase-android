@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-calls",
+    "version": "0.75.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.75.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-notify",
+          "version": {
+            "requires": "0.75.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-calls-0.75.0.aar",
+          "url": "palbase-calls-0.75.0.aar",
+          "size": 428401,
+          "sha512": "d9878f3abee7b28b799902e893918090ce19ccf64bc74e99a1cd76ee62d207e05e5079e0f81160e9847e2f1a4dbdc01ff523d0fb1d4a15955074fea298637fea",
+          "sha256": "79106474beee5c1065351241064420d7af31424b3b364a010cf93fecc9a6bde4",
+          "sha1": "7036b454a75c3719d5dd3bf94f251e73a094553a",
+          "md5": "fd8215fe8eee2d3ece3160d29df7e9bb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.livekit",
+          "module": "livekit-android",
+          "version": {
+            "requires": "2.29.2"
+          },
+          "excludes": [
+            {
+              "group": "com.github.davidliu",
+              "module": "audioswitch"
+            }
+          ]
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-telecom",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.startup",
+          "module": "startup-runtime",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.75.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-notify",
+          "version": {
+            "requires": "0.75.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-calls-0.75.0.aar",
+          "url": "palbase-calls-0.75.0.aar",
+          "size": 428401,
+          "sha512": "d9878f3abee7b28b799902e893918090ce19ccf64bc74e99a1cd76ee62d207e05e5079e0f81160e9847e2f1a4dbdc01ff523d0fb1d4a15955074fea298637fea",
+          "sha256": "79106474beee5c1065351241064420d7af31424b3b364a010cf93fecc9a6bde4",
+          "sha1": "7036b454a75c3719d5dd3bf94f251e73a094553a",
+          "md5": "fd8215fe8eee2d3ece3160d29df7e9bb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-calls-0.75.0-javadoc.jar",
+          "url": "palbase-calls-0.75.0-javadoc.jar",
+          "size": 730521,
+          "sha512": "71b7b96493e672b5036f19d48ddf72910dd7b712a8d47f2011a41fb560c44b4b7302c96a2a52b43366b300b918f3366f8a1772e2433bb907c5d5861ca83a6a68",
+          "sha256": "f2ad0f9832de94e991c64594345bcdf5f33b649729de66607ffde18465338f56",
+          "sha1": "c3858a85380ac3fa910f2bda74b92b7044e463af",
+          "md5": "d2b592d34cc6395debbbc1415d3cf06a"
+        }
+      ]
+    }
+  ]
+}

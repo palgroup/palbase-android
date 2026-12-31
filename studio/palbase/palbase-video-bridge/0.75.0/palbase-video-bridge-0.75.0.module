@@ -1,0 +1,145 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-video-bridge",
+    "version": "0.75.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.75.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-video-ui",
+          "version": {
+            "requires": "0.75.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-ui",
+          "version": {
+            "requires": "0.75.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-video-bridge-0.75.0.aar",
+          "url": "palbase-video-bridge-0.75.0.aar",
+          "size": 156664,
+          "sha512": "aef35997b9fff83eaa9d61c93f2e4cb4225e456ccfedec8b64d2c7861b9608771a775ef39a0fc013f0ca0225b6c14d772ababd693b3a4eee14b63c4eb2945a73",
+          "sha256": "b58a9b415c75a1018c0b63d10366f269d081c5f59ee99c4a9f9b7d14912c878c",
+          "sha1": "0aa1e0146bf3f0c59d88b762e1739eb18d1ac80e",
+          "md5": "96e25490fdfd74f27f177f81721bab87"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-video",
+          "version": {
+            "requires": "0.75.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.75.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-video-ui",
+          "version": {
+            "requires": "0.75.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-ui",
+          "version": {
+            "requires": "0.75.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-video-bridge-0.75.0.aar",
+          "url": "palbase-video-bridge-0.75.0.aar",
+          "size": 156664,
+          "sha512": "aef35997b9fff83eaa9d61c93f2e4cb4225e456ccfedec8b64d2c7861b9608771a775ef39a0fc013f0ca0225b6c14d772ababd693b3a4eee14b63c4eb2945a73",
+          "sha256": "b58a9b415c75a1018c0b63d10366f269d081c5f59ee99c4a9f9b7d14912c878c",
+          "sha1": "0aa1e0146bf3f0c59d88b762e1739eb18d1ac80e",
+          "md5": "96e25490fdfd74f27f177f81721bab87"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-video-bridge-0.75.0-javadoc.jar",
+          "url": "palbase-video-bridge-0.75.0-javadoc.jar",
+          "size": 465826,
+          "sha512": "7c40eebfb26662805606b7c5301d3bd5a2b4cfad99de2b5ea63db58bb2829d750dc7ae7d2d26430dfb54b1fb3b5b97b26846a8fa385aef795ccaacf6df04352a",
+          "sha256": "e256d122db51d12a4dec8691e61610eeffd4b51258d3f77e0ee35b6c6aa9e07a",
+          "sha1": "c8d11c6e3ae3689ba49221ba9d3699269bbdaf07",
+          "md5": "930bdf3879c2d9c18c1c7f7389d40202"
+        }
+      ]
+    }
+  ]
+}
