@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-palpay-bridge",
+    "version": "0.76.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.76.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-palpay",
+          "version": {
+            "requires": "0.76.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-palpay-bridge-0.76.0.aar",
+          "url": "palbase-palpay-bridge-0.76.0.aar",
+          "size": 306965,
+          "sha512": "66755a03fc5675b56b2e0cccac67a4002e1786d2a9d2f2917ada0180597b83941ceaebb0875a4255fa472e598fbf59c532989d2812f69cafd6840166c021d220",
+          "sha256": "df570585175097f79e1d2231cf09bd610548a06275a34e768b983cb5eb4e9a84",
+          "sha1": "14cc432651710ce001c5bc35524601d96d0c6eca",
+          "md5": "f25772bc3889d4d60616acbe0c95eefd"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-ui",
+          "version": {
+            "requires": "0.76.0"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.76.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-palpay",
+          "version": {
+            "requires": "0.76.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-palpay-bridge-0.76.0.aar",
+          "url": "palbase-palpay-bridge-0.76.0.aar",
+          "size": 306965,
+          "sha512": "66755a03fc5675b56b2e0cccac67a4002e1786d2a9d2f2917ada0180597b83941ceaebb0875a4255fa472e598fbf59c532989d2812f69cafd6840166c021d220",
+          "sha256": "df570585175097f79e1d2231cf09bd610548a06275a34e768b983cb5eb4e9a84",
+          "sha1": "14cc432651710ce001c5bc35524601d96d0c6eca",
+          "md5": "f25772bc3889d4d60616acbe0c95eefd"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-palpay-bridge-0.76.0-javadoc.jar",
+          "url": "palbase-palpay-bridge-0.76.0-javadoc.jar",
+          "size": 450999,
+          "sha512": "891634994ba89617542bd4954085f6223012e92afa631857914e914405d29be59922211ec930016c2527e802ecb7df5344b1f2c64c5aaf262476f1bf71ee0f6d",
+          "sha256": "da3329a52c34976c3770dac897a8276ceaf7270d9627cc5b4444b0c120787582",
+          "sha1": "ead9400a3c829bf7815a250a24a2cf2184925fe4",
+          "md5": "6ee0cb8ab90b94a2c3a128fef3e5b7a2"
+        }
+      ]
+    }
+  ]
+}
