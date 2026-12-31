@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-palpay",
+    "version": "0.78.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.78.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-palpay-0.78.0.aar",
+          "url": "palbase-palpay-0.78.0.aar",
+          "size": 1773655,
+          "sha512": "88e1eb9e1d2a776cea686bd58a6d476ff1501da30e47d2ef0d089f924df09987908435c67b32d2b2098c80adf7673cecd959bf5af70bc137a636bb127323a35c",
+          "sha256": "e1aec250353d2d29a689c310a8569184baec6f9ef8adc5bf8d4585e49a3a2c82",
+          "sha1": "218b811c3f53abd7347e412a73797cfb11f0324f",
+          "md5": "96964233e3303c7c0e12e833072cbd96"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.billingclient",
+          "module": "billing",
+          "version": {
+            "requires": "9.1.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.78.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-palpay-0.78.0.aar",
+          "url": "palbase-palpay-0.78.0.aar",
+          "size": 1773655,
+          "sha512": "88e1eb9e1d2a776cea686bd58a6d476ff1501da30e47d2ef0d089f924df09987908435c67b32d2b2098c80adf7673cecd959bf5af70bc137a636bb127323a35c",
+          "sha256": "e1aec250353d2d29a689c310a8569184baec6f9ef8adc5bf8d4585e49a3a2c82",
+          "sha1": "218b811c3f53abd7347e412a73797cfb11f0324f",
+          "md5": "96964233e3303c7c0e12e833072cbd96"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-palpay-0.78.0-javadoc.jar",
+          "url": "palbase-palpay-0.78.0-javadoc.jar",
+          "size": 2123374,
+          "sha512": "dee36953b8b774b12b469453149daab2b6bdb73c5de5d0f7d806f82948d7ac6ffbc135608e4fdfabcc9a1321cc4db489e881f11fe140b10e6b60054c6b056b49",
+          "sha256": "01ef3150f668f8e9f33df4a08622bc3d0bb24ac94be5ae1fff2f0afa86ed64e6",
+          "sha1": "73c96504f27cc108fc884a8b6fe093a49f3a0c5c",
+          "md5": "78fd96efa95c451cf4772aa73b25f373"
+        }
+      ]
+    }
+  ]
+}

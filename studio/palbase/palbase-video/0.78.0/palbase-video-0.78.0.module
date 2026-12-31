@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-video",
+    "version": "0.78.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.78.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-video-0.78.0.aar",
+          "url": "palbase-video-0.78.0.aar",
+          "size": 15661,
+          "sha512": "05c22c9050d8a756987a165aba944c674773e02b737bee6b30bf21d455afa2a21a0a59dba15f5d6f23050f49ed7ee0880b4cad342c1c4fc2ab29dd1b427844f4",
+          "sha256": "c71a91ce9adc22c156f950c2809a11369df1cd5a38e7a0c1f15b9d0843133c61",
+          "sha1": "e31ac8ec73512afa97c553e8024e4f9b445c7852",
+          "md5": "e4ea116aa56e8b090d8d8087ec7f5dc3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.media3",
+          "module": "media3-transformer",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-effect",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.78.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-video-0.78.0.aar",
+          "url": "palbase-video-0.78.0.aar",
+          "size": 15661,
+          "sha512": "05c22c9050d8a756987a165aba944c674773e02b737bee6b30bf21d455afa2a21a0a59dba15f5d6f23050f49ed7ee0880b4cad342c1c4fc2ab29dd1b427844f4",
+          "sha256": "c71a91ce9adc22c156f950c2809a11369df1cd5a38e7a0c1f15b9d0843133c61",
+          "sha1": "e31ac8ec73512afa97c553e8024e4f9b445c7852",
+          "md5": "e4ea116aa56e8b090d8d8087ec7f5dc3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-video-0.78.0-javadoc.jar",
+          "url": "palbase-video-0.78.0-javadoc.jar",
+          "size": 407716,
+          "sha512": "b806ab39a956f8da997556794f44dd5caab69b55584bbb4b7ca6d7bddf06433ba138b8b99cdb13972ad86f7d4fc1ff9227f9ac8eed3c5ee1d7ef30bb849e330b",
+          "sha256": "c90bcf65ca5a15186beb14a4620ba4c4e1be27858637bf8e4182fe272e7a6cb2",
+          "sha1": "e6422feee7003756308c9516c11cc1211ed751f4",
+          "md5": "652e65cbeb4c9e0dec2d79780c6e14ae"
+        }
+      ]
+    }
+  ]
+}
