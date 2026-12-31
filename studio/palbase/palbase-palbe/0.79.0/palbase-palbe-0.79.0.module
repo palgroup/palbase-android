@@ -1,0 +1,145 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-palbe",
+    "version": "0.79.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.79.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-ai",
+          "version": {
+            "requires": "0.79.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-palbe-0.79.0.aar",
+          "url": "palbase-palbe-0.79.0.aar",
+          "size": 364770,
+          "sha512": "f983bfc1cb9f3734b386c30ac1bb579f3aeadfffeb85e3cb7f0af8cf0cb0c01b4ea1f0a29214b3aea62cd173a483ffefce9169caadff6027a8a0b88119f4d961",
+          "sha256": "14f7da5fdc1e6e1bf9fc75c6033bba500ca5b85f8a14f5e12a07f435aa6e354b",
+          "sha1": "a1d43e54b13efc6200fde42111c111313b19c4d1",
+          "md5": "13c8e0cf7049c67ee856374925a72b02"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.crypto.tink",
+          "module": "tink-android",
+          "version": {
+            "requires": "1.24.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase",
+          "version": {
+            "requires": "0.79.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-ai",
+          "version": {
+            "requires": "0.79.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-palbe-0.79.0.aar",
+          "url": "palbase-palbe-0.79.0.aar",
+          "size": 364770,
+          "sha512": "f983bfc1cb9f3734b386c30ac1bb579f3aeadfffeb85e3cb7f0af8cf0cb0c01b4ea1f0a29214b3aea62cd173a483ffefce9169caadff6027a8a0b88119f4d961",
+          "sha256": "14f7da5fdc1e6e1bf9fc75c6033bba500ca5b85f8a14f5e12a07f435aa6e354b",
+          "sha1": "a1d43e54b13efc6200fde42111c111313b19c4d1",
+          "md5": "13c8e0cf7049c67ee856374925a72b02"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-palbe-0.79.0-javadoc.jar",
+          "url": "palbase-palbe-0.79.0-javadoc.jar",
+          "size": 680480,
+          "sha512": "29b1ba3b91118df68a393cf0ffe226ff6be7c5f026fbdb27b018bde070714f00d478d502495df1e28610d733818989e3bd6153e2a0bae66db719b201ba2c7cee",
+          "sha256": "9737c3954021b8bdb405eeabb7930f5fceb233fd153f3cfa6562f351e3c548d8",
+          "sha1": "de329a2cfef878988acb30aa6909b443a4e86cee",
+          "md5": "1b0d1a95458b40631ebaf7de006003c8"
+        }
+      ]
+    }
+  ]
+}

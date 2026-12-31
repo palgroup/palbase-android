@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-voice-bridge",
+    "version": "0.79.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.79.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-voice",
+          "version": {
+            "requires": "0.79.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-voice-bridge-0.79.0.aar",
+          "url": "palbase-voice-bridge-0.79.0.aar",
+          "size": 29154,
+          "sha512": "8643c777e78dd4bd31f02036ad7d3cd170375f503e93e8429b58aa7529879c54bc0dccbfb25d3bc47d3d77affd30ad95419e72e450f29b13172285be0a846b5e",
+          "sha256": "c75b233094372ee7b5e86b3f3580551a5969703fb02262666df2951c6d3d8f23",
+          "sha1": "9bd811522833a5e96cdb9096d6709b346fb43ec3",
+          "md5": "be5a39e8769ce25c984834113d115c32"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.79.0"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-voice",
+          "version": {
+            "requires": "0.79.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-voice-bridge-0.79.0.aar",
+          "url": "palbase-voice-bridge-0.79.0.aar",
+          "size": 29154,
+          "sha512": "8643c777e78dd4bd31f02036ad7d3cd170375f503e93e8429b58aa7529879c54bc0dccbfb25d3bc47d3d77affd30ad95419e72e450f29b13172285be0a846b5e",
+          "sha256": "c75b233094372ee7b5e86b3f3580551a5969703fb02262666df2951c6d3d8f23",
+          "sha1": "9bd811522833a5e96cdb9096d6709b346fb43ec3",
+          "md5": "be5a39e8769ce25c984834113d115c32"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-voice-bridge-0.79.0-javadoc.jar",
+          "url": "palbase-voice-bridge-0.79.0-javadoc.jar",
+          "size": 404798,
+          "sha512": "a6e9f9666e621bd20da87d9826b690acb963e8fe9488fd586a0e1814ab53264fc89d473f597ed86e6b49c5a5461542820bc9441dae042032ef18e67d1dae6b7f",
+          "sha256": "cd877d600f0b78339442bb5204cb4f7bf038fc9d89748f361fd99c60683f5290",
+          "sha1": "42b0ea8784a1c22dfbc0f8063bb068da936218b8",
+          "md5": "e468169bacd4b70161879ea9dce57201"
+        }
+      ]
+    }
+  ]
+}
