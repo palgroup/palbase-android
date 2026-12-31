@@ -1,0 +1,209 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-video-ui",
+    "version": "0.77.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-storage",
+          "version": {
+            "requires": "0.77.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-common",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-video-ui-0.77.0.aar",
+          "url": "palbase-video-ui-0.77.0.aar",
+          "size": 256756,
+          "sha512": "64cbff4b5d6925345064d1be82384f840385e005197eb58b5e7ea3d06b905349eabf4141e9ceef5e426573b7b7f1926adf0b1bb23cfc313e540967132d169214",
+          "sha256": "84aa8307ccf019dab508aa66adf85f08afeefd522e13c29bd0151325fffc0192",
+          "sha1": "795d214ed7095adeeabbb4c5e07c43eb502d1761",
+          "md5": "5d78a37b2b6497459a3d50e61cabdd9d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer-hls",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-datasource-okhttp",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-ui",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-session",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.3.2"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-storage",
+          "version": {
+            "requires": "0.77.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.08.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-common",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-video-ui-0.77.0.aar",
+          "url": "palbase-video-ui-0.77.0.aar",
+          "size": 256756,
+          "sha512": "64cbff4b5d6925345064d1be82384f840385e005197eb58b5e7ea3d06b905349eabf4141e9ceef5e426573b7b7f1926adf0b1bb23cfc313e540967132d169214",
+          "sha256": "84aa8307ccf019dab508aa66adf85f08afeefd522e13c29bd0151325fffc0192",
+          "sha1": "795d214ed7095adeeabbb4c5e07c43eb502d1761",
+          "md5": "5d78a37b2b6497459a3d50e61cabdd9d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-video-ui-0.77.0-javadoc.jar",
+          "url": "palbase-video-ui-0.77.0-javadoc.jar",
+          "size": 546467,
+          "sha512": "d48ce2e94c3416d628d54a6478e5c96b8828c648358dd76657490401b6a97cdd6a5b1f034ba9500759ef40906f7d1364969565f53c2e81c33d8002854f0fbc89",
+          "sha256": "51c68b48699f696684aa21838737907ac1e13949dfbd2b204a21f1a503a4ae3b",
+          "sha1": "a3b0b6d39ea6dd63fc99529559396c4b4a6451dc",
+          "md5": "450d4578ec7464a1124ad6dfbdc6b978"
+        }
+      ]
+    }
+  ]
+}
