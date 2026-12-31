@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "studio.palbase",
+    "module": "palbase-calls-bridge",
+    "version": "0.76.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.76.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-calls",
+          "version": {
+            "requires": "0.76.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-calls-bridge-0.76.1.aar",
+          "url": "palbase-calls-bridge-0.76.1.aar",
+          "size": 234577,
+          "sha512": "f2ee9269f4a7fd3ee19da81e65e75d0141436af70ca20e94b05d4574b770c47771d1b909f18c3067c87bb389d84320f9b63cc70d0daa78fad2f7834040b45114",
+          "sha256": "0ac2e3b728b4cea47842780b804d9476dab5c5acba13af94e836b1fcf3244ccc",
+          "sha1": "8217ecc636f7b5251828ebf3b7a74829cebc4733",
+          "md5": "e6919ea0b5a7afc53ce8c91891985f3e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "studio.palbase",
+          "module": "palbase-bridge",
+          "version": {
+            "requires": "0.76.1"
+          }
+        },
+        {
+          "group": "studio.palbase",
+          "module": "palbase-calls",
+          "version": {
+            "requires": "0.76.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "palbase-calls-bridge-0.76.1.aar",
+          "url": "palbase-calls-bridge-0.76.1.aar",
+          "size": 234577,
+          "sha512": "f2ee9269f4a7fd3ee19da81e65e75d0141436af70ca20e94b05d4574b770c47771d1b909f18c3067c87bb389d84320f9b63cc70d0daa78fad2f7834040b45114",
+          "sha256": "0ac2e3b728b4cea47842780b804d9476dab5c5acba13af94e836b1fcf3244ccc",
+          "sha1": "8217ecc636f7b5251828ebf3b7a74829cebc4733",
+          "md5": "e6919ea0b5a7afc53ce8c91891985f3e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "palbase-calls-bridge-0.76.1-javadoc.jar",
+          "url": "palbase-calls-bridge-0.76.1-javadoc.jar",
+          "size": 484008,
+          "sha512": "ad02cce01406cabec1f15744c6d85128a7d745cc564331d9376e72634a05bcbedeee4f123689906187baac052a5d7476de2a50f78c4644efe576fe9615f6aa1d",
+          "sha256": "1c5f794fc7e98149873f980f45b9775ec17ff27847995c58688734ce08987909",
+          "sha1": "b31ab165bea504b8ffaad6822a235d1808c4db16",
+          "md5": "1e16d69431df1d8373e17ea55c8c02a2"
+        }
+      ]
+    }
+  ]
+}
